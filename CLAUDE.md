@@ -25,3 +25,12 @@ This repository is intended for a Node.js-based project. The default stack shoul
 - Write clear, descriptive commit messages.
 - Document significant decisions in the README or relevant code comments.
 - Update this file when the project stack or conventions change.
+
+
+## Additional Project Rules
+
+- All forms must use react-hook-form.
+- All form validation must use Zod schemas.
+- Every new feature must include automated tests before completion.
+- Every input must have an associated label for accessibility.
+- AI-generated code must be verified before committing.
