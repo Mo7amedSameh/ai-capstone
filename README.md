@@ -6,6 +6,11 @@ A starter repository for an AI-focused capstone project.
 
 This repository provides a clean initial setup with common project files so you can start building quickly.
 
+## Prerequisites
+
+- Node.js 20 or newer
+- npm
+
 ## Getting Started
 
 1. Clone the repository.
