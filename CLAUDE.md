@@ -1,0 +1,26 @@
+# Claude Project Instructions
+
+## Project Stack
+
+This repository is intended for a Node.js-based project. The default stack should include:
+
+- Node.js 20+
+- npm for package management
+- JavaScript or TypeScript for application code
+- ESLint and Prettier for code quality
+
+## Coding Conventions
+
+- Write clear, readable, and maintainable code.
+- Use descriptive names for variables, functions, and files.
+- Prefer small, focused functions over large monolithic ones.
+- Keep comments concise and useful.
+- Follow consistent formatting with Prettier and ESLint.
+- Add tests for new behavior whenever practical.
+- Avoid committing secrets or environment-specific values.
+
+## Workflow
+
+- Keep changes scoped and easy to review.
+- Document significant decisions in the README or relevant code comments.
+- Update this file when the project stack or conventions change.
