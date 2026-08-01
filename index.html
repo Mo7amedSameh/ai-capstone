@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="settings-card" aria-labelledby="settings-title">
+        <header class="settings-header">
+          <div>
+            <p class="eyebrow">Account preferences</p>
+            <h1 id="settings-title">Settings</h1>
+          </div>
+          <div class="status-pill" id="save-status">Unsaved changes</div>
+        </header>
+
+        <form id="settings-form" novalidate>
+          <div class="form-grid">
+            <label class="field">
+              <span>Full name</span>
+              <input type="text" name="fullName" placeholder="Jordan Lee" required />
+            </label>
+
+            <label class="field">
+              <span>Email address</span>
+              <input type="email" name="email" placeholder="jordan@example.com" required />
+            </label>
+
+            <label class="field">
+              <span>Display name</span>
+              <input type="text" name="displayName" placeholder="jleedev" required />
+            </label>
+
+            <label class="field">
+              <span>Time zone</span>
+              <select name="timezone">
+                <option value="UTC">UTC</option>
+                <option value="America/New_York">New York</option>
+                <option value="Europe/London">London</option>
+                <option value="Asia/Tokyo">Tokyo</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Language</span>
+              <select name="language">
+                <option value="English">English</option>
+                <option value="Spanish">Spanish</option>
+                <option value="French">French</option>
+                <option value="German">German</option>
+              </select>
+            </label>
+
+            <label class="field field-checkbox">
+              <input type="checkbox" name="darkMode" />
+              <span>Enable dark mode</span>
+            </label>
+          </div>
+
+          <fieldset class="field-group">
+            <legend>Notifications</legend>
+            <label class="checkbox-row">
+              <input type="checkbox" name="emailNotifications" checked />
+              <span>Email alerts</span>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" name="pushNotifications" checked />
+              <span>Push notifications</span>
+            </label>
+            <label class="checkbox-row">
+              <input type="checkbox" name="weeklyDigest" />
+              <span>Weekly digest</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>Security</legend>
+            <label class="checkbox-row">
+              <input type="checkbox" name="twoFactor" checked />
+              <span>Require two-factor authentication</span>
+            </label>
+          </fieldset>
+
+          <div class="actions">
+            <button type="button" class="secondary" id="reset-btn">Reset</button>
+            <button type="submit">Save settings</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
