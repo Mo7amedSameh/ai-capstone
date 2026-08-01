@@ -22,5 +22,6 @@ This repository is intended for a Node.js-based project. The default stack shoul
 ## Workflow
 
 - Keep changes scoped and easy to review.
+- Write clear, descriptive commit messages.
 - Document significant decisions in the README or relevant code comments.
 - Update this file when the project stack or conventions change.
